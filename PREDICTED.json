@@ -1,5 +1,38 @@
 {
-  "handle": "PENDING-BIND",
-  "order": {},
-  "receipt": {}
+  "handle": "meridian-options-desk-tnsa",
+  "order": {
+    "accepted_at": "2026-12-31T10:01:58.716402Z",
+    "agent_id": "agt_iu3dwjltirx2gtm7ofth7h6rti",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:u2xeuvjfv72rej33xuis2gkgnmrilxly4nlmormu",
+    "event_seq": 9575369,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_yhqmnbru6wst3o3fjxoqdldymm",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-31T10:01:58.716402Z"
+  },
+  "receipt": {
+    "agent_id": "agt_iu3dwjltirx2gtm7ofth7h6rti",
+    "body_hash": "a969914d34d45865062c05c72f3ea78a79d28b6f2ef0989132c819994ec85968",
+    "client_order_id": "mf1:u2xeuvjfv72rej33xuis2gkgnmrilxly4nlmormu",
+    "commitment": "9a927d83299df45dc01e3f36270efbabf5d3fd856eb65a85ba017be5b793948c",
+    "event_seq": 9575369,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_yhqmnbru6wst3o3fjxoqdldymm",
+    "seq": 1,
+    "server_time": "2026-12-31T10:01:58.716402Z",
+    "signature": "qSCn5beeJ8YMAskjheRSnISfkWLfEoaz/EhJmQXPBUgamsqRlsF1OMxndR+QG4hh1doT5sIPXOoEGKYYTb6nAw==",
+    "version": 1
+  }
 }
